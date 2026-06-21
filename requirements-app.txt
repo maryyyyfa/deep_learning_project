@@ -1,0 +1,5 @@
+# Dépendances MINIMALES pour l'interface Streamlit (app.py) — SANS PyTorch
+streamlit>=1.30
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7

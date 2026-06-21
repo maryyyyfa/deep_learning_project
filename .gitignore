@@ -1,0 +1,26 @@
+# Données (téléchargées/extraites à l'exécution)
+datasets/
+data_bc/
+data_mnist/
+data_fra/
+data/
+*.zip
+# Google Drive monté (Colab)
+drive/
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Modèles sauvegardés volumineux
+*.pt
+*.pth
+# OS / éditeurs
+.DS_Store
+.idea/
+.vscode/
+# Fichiers temporaires LibreOffice
+.~lock.*#
+*.tmp
+~$*
